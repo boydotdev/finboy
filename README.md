@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/screenshots/fin-mascot.png" alt="Fin, the Finboy jellyfish" width="240">
+<img src="docs/screenshots/fin-happy.png" alt="Fin, the Finboy jellyfish" width="168">
 
 # Finboy
 
@@ -12,7 +12,23 @@
 &nbsp;
 [![MIT License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
+[![Latest release](https://img.shields.io/github/v/release/boydotdev/finboy?label=release&color=8b5cf6)](https://github.com/boydotdev/finboy/releases/latest)
+![Phone and Android TV](https://img.shields.io/badge/phone%20%2B%20Android%20TV-supported-3ddc84)
+![Kotlin and Jetpack Compose](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7f52ff?logo=kotlin&logoColor=white)
+
+<sub>[Install](#install) · [Getting started](#getting-started) · [Features](#features) · [Build from source](#building-from-source) · [Docs](#project-docs)</sub>
+
+<br>
+
+<img src="docs/screenshots/home-dark.png" alt="Finboy home screen in the dark Abyss theme" width="260">
+&nbsp;&nbsp;
+<img src="docs/screenshots/home-light.png" alt="Finboy home screen in the light Milk theme" width="260">
+
+<sub><b>Abyss</b> (dark) and <b>Milk</b> (light): the same home screen in both themes, or follow the system.</sub>
+
 </div>
+
+<br>
 
 Finboy connects to your own [Jellyfin](https://jellyfin.org) server. It's built in Kotlin with
 Jetpack Compose and Media3. Downloads fit a storage budget you set, playback resumes where you
@@ -23,18 +39,22 @@ if you run it. There are no accounts, analytics or ads. Finboy only talks to the
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/home-dark.png" width="240"><br><sub>Home (Abyss)</sub></td>
-    <td align="center"><img src="docs/screenshots/home-light.png" width="240"><br><sub>Home (Milk)</sub></td>
-    <td align="center"><img src="docs/screenshots/detail-movie.png" width="240"><br><sub>Movie detail</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/detail-movie.png" alt="Movie detail screen" width="190"><br><sub><b>Movie detail</b><br>Resume, download, tracks</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/downloads-quality.png" alt="Download quality picker" width="190"><br><sub><b>Download quality</b><br>Size and free space up front</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/audio-now-playing.png" alt="Audio now playing sheet" width="190"><br><sub><b>Now playing</b><br>10/30 s skips, sleep timer, queue</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/requests-discover.png" alt="Jellyseerr requests discover tab" width="190"><br><sub><b>Requests</b><br>Jellyseerr discover</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/downloads-quality.png" width="240"><br><sub>Download quality picker</sub></td>
-    <td align="center"><img src="docs/screenshots/requests-discover.png" width="240"><br><sub>Jellyseerr requests</sub></td>
-    <td align="center"><img src="docs/screenshots/audio-now-playing.png" width="240"><br><sub>Audio now playing</sub></td>
+    <td align="center" colspan="4"><img src="docs/screenshots/player-landscape.png" alt="Landscape video player with Skip Intro" width="800"><br><sub><b>Video player</b>: chapter-tick scrubber, Skip Intro, subtitle tracks, picture-in-picture</sub></td>
   </tr>
 </table>
 
-<p align="center"><img src="docs/screenshots/player-landscape.png" width="720"><br><sub>Video player</sub></p>
+<details>
+<summary><b>Meet Fin</b>, the mascot (four moods from the design gallery)</summary>
+<br>
+<p align="center"><img src="docs/screenshots/fin-mascot.png" alt="Fin in four moods: Float, Swim, Droop and Happy, plus the bead loader" width="300"></p>
+<p align="center"><sub>Float, Swim, Droop and Happy, plus the bead loader. See the <a href="docs/JELLY.md#fin">Jelly design language</a>.</sub></p>
+</details>
 
 ## Features
 
