@@ -1,0 +1,45 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+ xmlns:tools="http://schemas.android.com/tools">
+ <uses-permission android:name="android.permission.INTERNET" />
+ <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+ <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+ <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+ <uses-feature android:name="android.software.leanback" android:required="false" />
+ <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+ <application android:name=".app.FinboyApplication" android:banner="@drawable/tv_banner" android:allowBackup="false" android:label="Finboy" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:theme="@style/Theme.Finboy" android:networkSecurityConfig="@xml/network_security_config" android:supportsRtl="true">
+  <receiver android:name=".update.UpdateResultReceiver" android:exported="false" />
+  <activity
+   android:name=".player.VideoPlayerActivity"
+   android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode"
+   android:exported="false"
+   android:launchMode="singleTask"
+   android:resizeableActivity="true"
+   android:supportsPictureInPicture="true"
+   android:theme="@style/Theme.Finboy" />
+  <service
+   android:name=".player.AudioPlaybackService"
+   android:exported="true"
+   android:foregroundServiceType="mediaPlayback">
+   <intent-filter>
+    <action android:name="androidx.media3.session.MediaSessionService" />
+   </intent-filter>
+  </service>
+  <activity android:name=".app.MainActivity" android:exported="true" android:launchMode="singleTop">
+   <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+   <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LEANBACK_LAUNCHER" /></intent-filter>
+   <intent-filter>
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    <data android:scheme="finboy" />
+   </intent-filter>
+  </activity>
+  <service android:name="androidx.work.impl.foreground.SystemForegroundService"
+   android:foregroundServiceType="dataSync" tools:node="merge" />
+  <receiver android:name=".downloads.engine.DownloadActionReceiver" android:exported="false" />
+ </application>
+</manifest>

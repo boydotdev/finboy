@@ -1,0 +1,6 @@
+<resources>
+ <string name="jelly_loading">Loading</string>
+ <string name="jelly_refreshing">Refreshing</string>
+ <string name="jelly_fin_play">Play with Fin</string>
+ <string name="jelly_storage_usage">Finboy %1$s, other %2$s, free %3$s</string>
+</resources>

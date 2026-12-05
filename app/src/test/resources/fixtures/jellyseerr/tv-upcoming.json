@@ -1,0 +1,50 @@
+{
+  "page": 1,
+  "totalPages": 22,
+  "totalResults": 432,
+  "results": [
+    {
+      "id": 337372,
+      "firstAirDate": "2026-12-15",
+      "genreIds": [
+        10759,
+        80
+      ],
+      "mediaType": "tv",
+      "name": "Esref Tek",
+      "originCountry": [
+        "TR"
+      ],
+      "originalLanguage": "tr",
+      "originalName": "Eşref Tek",
+      "overview": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+      "popularity": 18.9997,
+      "voteAverage": 0,
+      "voteCount": 0,
+      "backdropPath": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+      "posterPath": "/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg"
+    },
+    {
+      "id": 224377,
+      "firstAirDate": "2026-12-25",
+      "genreIds": [
+        10765,
+        10759
+      ],
+      "mediaType": "tv",
+      "name": "Harry Potter",
+      "originCountry": [
+        "GB",
+        "US"
+      ],
+      "originalLanguage": "en",
+      "originalName": "Harry Potter",
+      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+      "popularity": 16.7359,
+      "voteAverage": 0,
+      "voteCount": 0,
+      "backdropPath": "/4737GKC5SaD0L7hbjxBG1DF7c4R.jpg",
+      "posterPath": "/6spxkjxCcog8HR3cLsDVROsjz3h.jpg"
+    }
+  ]
+}

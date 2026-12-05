@@ -1,0 +1,14 @@
+{
+  "activeAccountKey": "fixture-server:fixture-user",
+  "sessions": [
+    {
+      "server": {"id":"fixture-server","primaryUrl":"https://fixture.invalid","serverId":"fixture-server"},
+      "userId": "fixture-user", "userName": "Fixture A", "accessToken": "synthetic-a"
+    },
+    {
+      "server": {"id":"fixture-server","primaryUrl":"https://fixture.invalid","serverId":"fixture-server"},
+      "userId": "second-user", "userName": "Fixture B", "accessToken": "synthetic-b"
+    }
+  ],
+  "servers": [{"id":"fixture-server","primaryUrl":"https://fixture.invalid","serverId":"fixture-server"}]
+}

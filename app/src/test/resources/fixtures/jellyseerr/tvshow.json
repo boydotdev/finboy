@@ -1,0 +1,198 @@
+{
+  "createdBy": [
+    {
+      "id": 9813,
+      "credit_id": "5256c8c219c2956ff604858a",
+      "name": "David Benioff",
+      "original_name": "David Benioff",
+      "gender": 2,
+      "profile_path": "/xvNN5huL0X8yJ7h3IZfGG4O2zBD.jpg"
+    }
+  ],
+  "episodeRunTime": [],
+  "firstAirDate": "2011-04-17",
+  "genres": [
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    }
+  ],
+  "relatedVideos": [
+    {
+      "site": "YouTube",
+      "key": "KPLWWIOCOOQ",
+      "name": "Official Series Trailer",
+      "size": 1080,
+      "type": "Trailer",
+      "url": "https://www.youtube.com/watch?v=KPLWWIOCOOQ"
+    }
+  ],
+  "homepage": "https://www.hbo.com/game-of-thrones",
+  "id": 1399,
+  "inProduction": false,
+  "languages": [
+    "en"
+  ],
+  "lastAirDate": "2019-05-19",
+  "name": "Game of Thrones",
+  "networks": [
+    {
+      "id": 49,
+      "name": "HBO",
+      "originCountry": "US",
+      "logoPath": "/tuomPhY2UtuPTqqFnKMVHvSb724.png"
+    }
+  ],
+  "numberOfEpisodes": 73,
+  "numberOfSeasons": 8,
+  "originCountry": [
+    "US"
+  ],
+  "originalLanguage": "en",
+  "originalName": "Game of Thrones",
+  "tagline": "Winter is coming.",
+  "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
+  "popularity": 192.0451,
+  "productionCompanies": [
+    {
+      "id": 12525,
+      "name": "Television 360",
+      "originCountry": "US",
+      "logoPath": null
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso_3166_1": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "contentRatings": {
+    "results": [
+      {
+        "descriptors": [],
+        "iso_3166_1": "FR",
+        "rating": "16"
+      }
+    ]
+  },
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "seasons": [
+    {
+      "airDate": "2010-12-05",
+      "episodeCount": 300,
+      "id": 3627,
+      "name": "Specials",
+      "overview": "",
+      "seasonNumber": 0,
+      "posterPath": "/aos6lC1JGYt6ZRL85lgstNsfSeY.jpg"
+    },
+    {
+      "airDate": "2011-04-17",
+      "episodeCount": 10,
+      "id": 3624,
+      "name": "Season 1",
+      "overview": "Trouble is brewing in the Seven Kingdoms of Westeros. For the driven inhabitants of this visionary world, control of Westeros' Iron Throne holds the lure of great power. But in a land where the seasons can last a lifetime, winter is coming...and beyond the Great Wall that protects them, an ancient evil has returned. In Season One, the story centers on three primary areas: the Stark and the Lannister families, whose designs on controlling the throne threaten a tenuous peace; the dragon princess Daenerys, heir to the former dynasty, who waits just over the Narrow Sea with her malevolent brother Viserys; and the Great Wall--a massive barrier of ice where a forgotten danger is stirring.",
+      "seasonNumber": 1,
+      "posterPath": "/wgfKiqzuMrFIkU1M68DDDY8kGC1.jpg"
+    },
+    {
+      "airDate": "2012-04-01",
+      "episodeCount": 10,
+      "id": 3625,
+      "name": "Season 2",
+      "overview": "The cold winds of winter are rising in Westeros...war is coming...and five kings continue their savage quest for control of the all-powerful Iron Throne. With winter fast approaching, the coveted Iron Throne is occupied by the cruel Joffrey, counseled by his conniving mother Cersei and uncle Tyrion. But the Lannister hold on the Throne is under assault on many fronts. Meanwhile, a new leader is rising among the wildings outside the Great Wall, adding new perils for Jon Snow and the order of the Night's Watch.",
+      "seasonNumber": 2,
+      "posterPath": "/9xfNkPwDOqyeUvfNhs1XlWA0esP.jpg"
+    },
+    {
+      "airDate": "2013-03-31",
+      "episodeCount": 10,
+      "id": 3626,
+      "name": "Season 3",
+      "overview": "Duplicity and treachery...nobility and honor...conquest and triumph...and, of course, dragons. In Season 3, family and loyalty are the overarching themes as many critical storylines from the first two seasons come to a brutal head. Meanwhile, the Lannisters maintain their hold on King's Landing, though stirrings in the North threaten to alter the balance of power; Robb Stark, King of the North, faces a major calamity as he tries to build on his victories; a massive army of wildlings led by Mance Rayder march for the Wall; and Daenerys Targaryen--reunited with her dragons--attempts to raise an army in her quest for the Iron Throne.",
+      "seasonNumber": 3,
+      "posterPath": "/5MkZjRnCKiIGn3bkXrXfndEzqOU.jpg"
+    },
+    {
+      "airDate": "2014-04-06",
+      "episodeCount": 10,
+      "id": 3628,
+      "name": "Season 4",
+      "overview": "The War of the Five Kings is drawing to a close, but new intrigues and plots are in motion, and the surviving factions must contend with enemies not only outside their ranks, but within.",
+      "seasonNumber": 4,
+      "posterPath": "/jXIMScXE4J4EVHUba1JgxZnWbo4.jpg"
+    },
+    {
+      "airDate": "2015-04-12",
+      "episodeCount": 10,
+      "id": 62090,
+      "name": "Season 5",
+      "overview": "The War of the Five Kings, once thought to be drawing to a close, is instead entering a new and more chaotic phase. Westeros is on the brink of collapse, and many are seizing what they can while the realm implodes, like a corpse making a feast for crows.",
+      "seasonNumber": 5,
+      "posterPath": "/7Q1Hy1AHxAzA2lsmzEMBvuWTX0x.jpg"
+    },
+    {
+      "airDate": "2016-04-24",
+      "episodeCount": 10,
+      "id": 71881,
+      "name": "Season 6",
+      "overview": "Following the shocking developments at the conclusion of season five, survivors from all parts of Westeros and Essos regroup to press forward, inexorably, towards their uncertain individual fates. Familiar faces will forge new alliances to bolster their strategic chances at survival, while new characters will emerge to challenge the balance of power in the east, west, north and south.",
+      "seasonNumber": 6,
+      "posterPath": "/p1udLh0gfqyZFmXBGa393gk8go5.jpg"
+    },
+    {
+      "airDate": "2017-07-16",
+      "episodeCount": 7,
+      "id": 81266,
+      "name": "Season 7",
+      "overview": "The long winter is here. And with it comes a convergence of armies and attitudes that have been brewing for years.",
+      "seasonNumber": 7,
+      "posterPath": "/oX51n32QyHeFP5kErksemJsJljL.jpg"
+    },
+    {
+      "airDate": "2019-04-14",
+      "episodeCount": 6,
+      "id": 107971,
+      "name": "Season 8",
+      "overview": "The Great War has come, the Wall has fallen and the Night King's army of the dead marches towards Westeros. The end is here, but who will take the Iron Throne?",
+      "seasonNumber": 8,
+      "posterPath": "/yToCshWmirenreC6mrHwFAScFNJ.jpg"
+    }
+  ],
+  "status": "Ended",
+  "type": "Scripted",
+  "voteAverage": 8.476,
+  "voteCount": 28264,
+  "backdropPath": "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+  "lastEpisodeToAir": {
+    "id": 1551830,
+    "airDate": "2019-05-19",
+    "episodeNumber": 6,
+    "name": "The Iron Throne",
+    "overview": "In the aftermath of the devastating attack on King's Landing, Daenerys must face the survivors.",
+    "productionCode": "806",
+    "seasonNumber": 8,
+    "showId": 1399,
+    "voteAverage": 4.467,
+    "stillPath": "/zBi2O5EJfgTS6Ae0HdAYLm9o2nf.jpg"
+  },
+  "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+  "externalIds": {
+    "facebookId": "GameOfThrones",
+    "freebaseId": "/en/game_of_thrones",
+    "freebaseMid": "/m/0524b41",
+    "imdbId": "tt0944947",
+    "instagramId": "gameofthrones",
+    "tvdbId": 121361,
+    "tvrageId": 24493,
+    "twitterId": "GameOfThrones"
+  },
+  "onUserWatchlist": false
+}

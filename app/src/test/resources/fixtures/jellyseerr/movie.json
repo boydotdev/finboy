@@ -1,0 +1,203 @@
+{
+  "id": 603,
+  "adult": false,
+  "budget": 63000000,
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    }
+  ],
+  "relatedVideos": [
+    {
+      "site": "YouTube",
+      "key": "w-efbYj1YHA",
+      "name": "How KEANU REEVES prepared for THE MATRIX",
+      "size": 1080,
+      "type": "Featurette",
+      "url": "https://www.youtube.com/watch?v=w-efbYj1YHA"
+    }
+  ],
+  "originalLanguage": "en",
+  "originalTitle": "The Matrix",
+  "popularity": 39.1464,
+  "productionCompanies": [
+    {
+      "id": 79,
+      "name": "Village Roadshow Pictures",
+      "originCountry": "US",
+      "logoPath": "/at4uYdwAAgNRKhZuuFX8ShKSybw.png"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "releaseDate": "1999-03-31",
+  "releases": {
+    "results": [
+      {
+        "iso_3166_1": "AE",
+        "release_dates": [
+          {
+            "certification": "",
+            "descriptors": [],
+            "iso_639_1": "",
+            "note": "",
+            "release_date": "2016-01-07T00:00:00.000Z",
+            "type": 4
+          }
+        ]
+      }
+    ]
+  },
+  "revenue": 463517383,
+  "spokenLanguages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    }
+  ],
+  "status": "Released",
+  "title": "The Matrix",
+  "video": false,
+  "voteAverage": 8.265,
+  "voteCount": 29392,
+  "backdropPath": "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+  "homepage": "http://www.warnerbros.com/matrix",
+  "imdbId": "tt0133093",
+  "overview": "The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+  "posterPath": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+  "runtime": 136,
+  "tagline": "Believe the unbelievable.",
+  "collection": {
+    "id": 2344,
+    "name": "The Matrix Collection",
+    "posterPath": "/bV9qTVHTVf0gkW0j7p7M0ILD4pG.jpg",
+    "backdropPath": "/bRm2DEgUiYciDw3myHuYFInD7la.jpg"
+  },
+  "externalIds": {
+    "facebookId": "TheMatrixMovie",
+    "imdbId": "tt0133093",
+    "instagramId": "thematrixmovie",
+    "twitterId": "thematrixmovie"
+  },
+  "mediaInfo": {
+    "downloadStatus": [],
+    "downloadStatus4k": [],
+    "id": 613,
+    "mediaType": "movie",
+    "tmdbId": 603,
+    "tvdbId": null,
+    "imdbId": null,
+    "status": 5,
+    "status4k": 1,
+    "createdAt": "2025-03-08T12:00:00.000Z",
+    "updatedAt": "2025-03-08T12:00:00.000Z",
+    "lastSeasonChange": "2025-03-08T12:00:00.000Z",
+    "mediaAddedAt": "2025-03-08T12:00:00.000Z",
+    "serviceId": 1,
+    "serviceId4k": null,
+    "externalServiceId": 9,
+    "externalServiceId4k": null,
+    "externalServiceSlug": "fixture-title",
+    "externalServiceSlug4k": null,
+    "ratingKey": null,
+    "ratingKey4k": null,
+    "jellyfinMediaId": "ab00000000000000000000000000025b",
+    "jellyfinMediaId4k": null,
+    "requests": [
+      {
+        "id": 20,
+        "status": 5,
+        "createdAt": "2025-03-08T12:00:00.000Z",
+        "updatedAt": "2025-03-08T12:00:00.000Z",
+        "type": "movie",
+        "is4k": false,
+        "serverId": 1,
+        "profileId": 1,
+        "rootFolder": "/media/library",
+        "languageProfileId": null,
+        "tags": [],
+        "isAutoRequest": false,
+        "media": {
+          "downloadStatus": [],
+          "downloadStatus4k": [],
+          "id": 613,
+          "mediaType": "movie",
+          "tmdbId": 603,
+          "tvdbId": null,
+          "imdbId": null,
+          "status": 5,
+          "status4k": 1,
+          "createdAt": "2025-03-08T12:00:00.000Z",
+          "updatedAt": "2025-03-08T12:00:00.000Z",
+          "lastSeasonChange": "2025-03-08T12:00:00.000Z",
+          "mediaAddedAt": "2025-03-08T12:00:00.000Z",
+          "serviceId": 1,
+          "serviceId4k": null,
+          "externalServiceId": 9,
+          "externalServiceId4k": null,
+          "externalServiceSlug": "fixture-title",
+          "externalServiceSlug4k": null,
+          "ratingKey": null,
+          "ratingKey4k": null,
+          "jellyfinMediaId": "ab00000000000000000000000000025b",
+          "jellyfinMediaId4k": null,
+          "mediaUrl": "https://library.example.invalid/",
+          "serviceUrl": "https://media.example.invalid/"
+        },
+        "requestedBy": {
+          "id": 7,
+          "username": null,
+          "jellyfinUsername": "aster",
+          "plexUsername": null,
+          "displayName": "Aster Reed",
+          "jellyfinUserId": "ac000000000000000000000000000000",
+          "plexId": null,
+          "requestCount": 367,
+          "userType": 3,
+          "permissions": 2,
+          "warnings": [],
+          "createdAt": "2025-03-08T12:00:00.000Z",
+          "updatedAt": "2025-03-08T12:00:00.000Z",
+          "recoveryLinkExpirationDate": null,
+          "movieQuotaLimit": null,
+          "movieQuotaDays": null,
+          "tvQuotaLimit": null,
+          "tvQuotaDays": null
+        },
+        "modifiedBy": {
+          "id": 7,
+          "username": null,
+          "jellyfinUsername": "aster",
+          "plexUsername": null,
+          "displayName": "Aster Reed",
+          "jellyfinUserId": "ac000000000000000000000000000000",
+          "plexId": null,
+          "requestCount": 367,
+          "userType": 3,
+          "permissions": 2,
+          "warnings": [],
+          "createdAt": "2025-03-08T12:00:00.000Z",
+          "updatedAt": "2025-03-08T12:00:00.000Z",
+          "recoveryLinkExpirationDate": null,
+          "movieQuotaLimit": null,
+          "movieQuotaDays": null,
+          "tvQuotaLimit": null,
+          "tvQuotaDays": null
+        },
+        "seasons": [],
+        "seasonCount": 0
+      }
+    ],
+    "issues": [],
+    "seasons": [],
+    "mediaUrl": "https://library.example.invalid/",
+    "serviceUrl": "https://media.example.invalid/"
+  },
+  "onUserWatchlist": false
+}

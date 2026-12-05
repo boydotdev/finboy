@@ -1,0 +1,96 @@
+{
+  "page": 1,
+  "totalPages": 500,
+  "totalResults": 10000,
+  "results": [
+    {
+      "id": 1255833,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        53
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "Whalefall",
+      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "popularity": 71.2474,
+      "releaseDate": "2026-10-14",
+      "title": "Whalefall",
+      "video": false,
+      "voteAverage": 6.754,
+      "voteCount": 207,
+      "backdropPath": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "posterPath": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
+    },
+    {
+      "id": 294607,
+      "firstAirDate": "2026-12-01",
+      "genreIds": [
+        18,
+        10768,
+        80
+      ],
+      "mediaType": "tv",
+      "name": "Trinity",
+      "originCountry": [
+        "GB",
+        "US"
+      ],
+      "originalLanguage": "en",
+      "originalName": "Trinity",
+      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "popularity": 9.327,
+      "voteAverage": 6.6,
+      "voteCount": 12,
+      "backdropPath": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "posterPath": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg"
+    },
+    {
+      "id": 8802,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Quiet Harbor",
+      "overview": "A lighthouse keeper investigates a mysterious signal.",
+      "popularity": 125.4892,
+      "releaseDate": "2026-10-16",
+      "title": "The Quiet Harbor",
+      "video": false,
+      "voteAverage": 8.411,
+      "voteCount": 331,
+      "backdropPath": "/fixture-backdropPath.jpg",
+      "posterPath": "/fixture-posterPath.jpg",
+      "mediaInfo": {
+        "downloadStatus": [],
+        "downloadStatus4k": [],
+        "id": 8902,
+        "mediaType": "movie",
+        "tmdbId": 8802,
+        "tvdbId": null,
+        "imdbId": null,
+        "status": 5,
+        "status4k": 1,
+        "createdAt": "2025-03-08T12:00:00.000Z",
+        "updatedAt": "2025-03-08T12:00:00.000Z",
+        "lastSeasonChange": "2025-03-08T12:00:00.000Z",
+        "mediaAddedAt": "2025-03-08T12:00:00.000Z",
+        "serviceId": 1,
+        "serviceId4k": null,
+        "externalServiceId": 9,
+        "externalServiceId4k": null,
+        "externalServiceSlug": "fixture-title",
+        "externalServiceSlug4k": null,
+        "ratingKey": null,
+        "ratingKey4k": null,
+        "jellyfinMediaId": "ab000000000000000000000000002262",
+        "jellyfinMediaId4k": null,
+        "watchlists": [],
+        "mediaUrl": "https://library.example.invalid/",
+        "serviceUrl": "https://media.example.invalid/"
+      }
+    }
+  ]
+}

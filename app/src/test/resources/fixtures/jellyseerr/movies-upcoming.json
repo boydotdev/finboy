@@ -1,0 +1,95 @@
+{
+  "page": 1,
+  "totalPages": 135,
+  "totalResults": 2683,
+  "results": [
+    {
+      "id": 1003596,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        878,
+        28,
+        12
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "Avengers: Doomsday",
+      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "popularity": 267.8189,
+      "releaseDate": "2026-12-16",
+      "title": "Avengers: Doomsday",
+      "video": false,
+      "voteAverage": 0,
+      "voteCount": 0,
+      "backdropPath": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
+    },
+    {
+      "id": 1584720,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        35
+      ],
+      "originalLanguage": "tr",
+      "originalTitle": "Recep İvedik 8: Veresiye",
+      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+      "popularity": 66.2963,
+      "releaseDate": "2026-12-11",
+      "title": "Recep Ivedik 8: On Tab",
+      "video": false,
+      "voteAverage": 0,
+      "voteCount": 0,
+      "backdropPath": "/pmJmyFilPESnOxnrsx7hoHGdlix.jpg",
+      "posterPath": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg"
+    },
+    {
+      "id": 8803,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        878,
+        12,
+        28
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Quiet Harbor",
+      "overview": "A lighthouse keeper investigates a mysterious signal.",
+      "popularity": 18.9018,
+      "releaseDate": "2027-05-26",
+      "title": "The Quiet Harbor",
+      "video": false,
+      "voteAverage": 0,
+      "voteCount": 0,
+      "backdropPath": "/fixture-backdropPath.jpg",
+      "posterPath": "/fixture-posterPath.jpg",
+      "mediaInfo": {
+        "downloadStatus": [],
+        "downloadStatus4k": [],
+        "id": 8903,
+        "mediaType": "movie",
+        "tmdbId": 8803,
+        "tvdbId": null,
+        "imdbId": null,
+        "status": 3,
+        "status4k": 1,
+        "createdAt": "2025-03-08T12:00:00.000Z",
+        "updatedAt": "2025-03-08T12:00:00.000Z",
+        "lastSeasonChange": "2025-03-08T12:00:00.000Z",
+        "mediaAddedAt": "2025-03-08T12:00:00.000Z",
+        "serviceId": 1,
+        "serviceId4k": null,
+        "externalServiceId": 9,
+        "externalServiceId4k": null,
+        "externalServiceSlug": "fixture-title",
+        "externalServiceSlug4k": null,
+        "ratingKey": null,
+        "ratingKey4k": null,
+        "jellyfinMediaId": null,
+        "jellyfinMediaId4k": null,
+        "watchlists": [],
+        "serviceUrl": "https://media.example.invalid/"
+      }
+    }
+  ]
+}

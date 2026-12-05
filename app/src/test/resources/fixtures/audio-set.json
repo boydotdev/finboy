@@ -1,0 +1,26 @@
+{
+  "Id": "fixture-dj-set",
+  "Name": "Harbour Radio – Midnight Set",
+  "Type": "Audio",
+  "MediaType": "Audio",
+  "AlbumId": "fixture-dj-album",
+  "AlbumPrimaryImageTag": "fixture-album-cover",
+  "ImageTags": {},
+  "BackdropImageTags": [],
+  "ImageBlurHashes": {
+    "Primary": {
+      "fixture-other-cover": "LKO2?U%2Tw=w]~RBVZRi};RPxuwH",
+      "fixture-album-cover": "LEHV6nWB2yk8pyo0adR*.7kCMdnj"
+    }
+  },
+  "RunTimeTicks": 75486240000,
+  "UserData": {
+    "PlaybackPositionTicks": 0,
+    "PlayCount": 4,
+    "IsFavorite": false,
+    "LastPlayedDate": "2026-12-04T21:37:31.818076Z",
+    "Played": true,
+    "Key": "fixture-dj-set",
+    "ItemId": "fixture-dj-set"
+  }
+}

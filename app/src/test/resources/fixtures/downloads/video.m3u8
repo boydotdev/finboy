@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-TARGETDURATION:6
+#EXT-X-MEDIA-SEQUENCE:10
+#EXT-X-MAP:URI="../init.mp4?api_key=fixture-query-secret"
+#EXTINF:6.000,
+parts/first.m4s?api_key=fixture-query-secret
+#EXTINF:4.500,
+parts/last.m4s
+#EXT-X-ENDLIST

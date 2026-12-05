@@ -1,0 +1,99 @@
+{
+  "page": 1,
+  "totalPages": 1001,
+  "totalResults": 20001,
+  "keywords": [],
+  "results": [
+    {
+      "id": 81723,
+      "firstAirDate": "2022-01-24",
+      "genreIds": [
+        18
+      ],
+      "mediaType": "tv",
+      "name": "The Gilded Age",
+      "originCountry": [
+        "US"
+      ],
+      "originalLanguage": "en",
+      "originalName": "The Gilded Age",
+      "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+      "popularity": 964.9928,
+      "voteAverage": 7.706,
+      "voteCount": 308,
+      "backdropPath": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "posterPath": "/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg"
+    },
+    {
+      "id": 79744,
+      "firstAirDate": "2018-10-16",
+      "genreIds": [
+        80,
+        18,
+        35
+      ],
+      "mediaType": "tv",
+      "name": "The Rookie",
+      "originCountry": [
+        "US"
+      ],
+      "originalLanguage": "en",
+      "originalName": "The Rookie",
+      "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
+      "popularity": 899.7206,
+      "voteAverage": 8.53,
+      "voteCount": 3645,
+      "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+      "posterPath": "/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg"
+    },
+    {
+      "id": 8801,
+      "firstAirDate": "2002-06-02",
+      "genreIds": [
+        80,
+        18
+      ],
+      "mediaType": "tv",
+      "name": "The Quiet Harbor",
+      "originCountry": [
+        "US"
+      ],
+      "originalLanguage": "en",
+      "originalName": "The Quiet Harbor",
+      "overview": "A lighthouse keeper investigates a mysterious signal.",
+      "popularity": 819.2188,
+      "voteAverage": 8.638,
+      "voteCount": 2935,
+      "backdropPath": "/fixture-backdropPath.jpg",
+      "posterPath": "/fixture-posterPath.jpg",
+      "mediaInfo": {
+        "downloadStatus": [],
+        "downloadStatus4k": [],
+        "id": 8901,
+        "mediaType": "tv",
+        "tmdbId": 8801,
+        "tvdbId": 8803,
+        "imdbId": null,
+        "status": 7,
+        "status4k": 1,
+        "createdAt": "2025-03-08T12:00:00.000Z",
+        "updatedAt": "2025-03-08T12:00:00.000Z",
+        "lastSeasonChange": "2025-03-08T12:00:00.000Z",
+        "mediaAddedAt": "2025-03-08T12:00:00.000Z",
+        "serviceId": 1,
+        "serviceId4k": null,
+        "externalServiceId": 9,
+        "externalServiceId4k": null,
+        "externalServiceSlug": "fixture-title",
+        "externalServiceSlug4k": null,
+        "ratingKey": null,
+        "ratingKey4k": null,
+        "jellyfinMediaId": "ab000000000000000000000000002261",
+        "jellyfinMediaId4k": null,
+        "watchlists": [],
+        "mediaUrl": "https://library.example.invalid/",
+        "serviceUrl": "https://media.example.invalid/"
+      }
+    }
+  ]
+}

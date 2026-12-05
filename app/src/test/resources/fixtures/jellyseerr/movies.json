@@ -1,0 +1,97 @@
+{
+  "page": 1,
+  "totalPages": 1001,
+  "totalResults": 20001,
+  "keywords": [],
+  "results": [
+    {
+      "id": 1300968,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        878,
+        28,
+        12
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "popularity": 293.926,
+      "releaseDate": "2026-11-18",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "video": false,
+      "voteAverage": 7.7,
+      "voteCount": 503,
+      "backdropPath": "/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+      "posterPath": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"
+    },
+    {
+      "id": 1003596,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        878,
+        28,
+        12
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "Avengers: Doomsday",
+      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "popularity": 267.8189,
+      "releaseDate": "2026-12-16",
+      "title": "Avengers: Doomsday",
+      "video": false,
+      "voteAverage": 0,
+      "voteCount": 0,
+      "backdropPath": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
+    },
+    {
+      "id": 8800,
+      "mediaType": "movie",
+      "adult": false,
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "en",
+      "originalTitle": "The Quiet Harbor",
+      "overview": "A lighthouse keeper investigates a mysterious signal.",
+      "popularity": 125.4892,
+      "releaseDate": "2026-10-16",
+      "title": "The Quiet Harbor",
+      "video": false,
+      "voteAverage": 8.4,
+      "voteCount": 323,
+      "backdropPath": "/fixture-backdropPath.jpg",
+      "posterPath": "/fixture-posterPath.jpg",
+      "mediaInfo": {
+        "downloadStatus": [],
+        "downloadStatus4k": [],
+        "id": 8900,
+        "mediaType": "movie",
+        "tmdbId": 8800,
+        "tvdbId": null,
+        "imdbId": null,
+        "status": 5,
+        "status4k": 1,
+        "createdAt": "2025-03-08T12:00:00.000Z",
+        "updatedAt": "2025-03-08T12:00:00.000Z",
+        "lastSeasonChange": "2025-03-08T12:00:00.000Z",
+        "mediaAddedAt": "2025-03-08T12:00:00.000Z",
+        "serviceId": 1,
+        "serviceId4k": null,
+        "externalServiceId": 9,
+        "externalServiceId4k": null,
+        "externalServiceSlug": "fixture-title",
+        "externalServiceSlug4k": null,
+        "ratingKey": null,
+        "ratingKey4k": null,
+        "jellyfinMediaId": "ab000000000000000000000000002260",
+        "jellyfinMediaId4k": null,
+        "watchlists": [],
+        "mediaUrl": "https://library.example.invalid/",
+        "serviceUrl": "https://media.example.invalid/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Finboy talks to self-hosted servers on many kinds of private addresses (home LAN, Tailscale,
+ .local mDNS names), which this XML format cannot express as IP ranges. The platform therefore
+ permits cleartext, and Kotlin enforces the real policy: EndpointSecurity (Jellyfin API, media,
+ artwork and downloads via OkHttp) and normalizeJellyseerrUrl (Requests) allow plain HTTP only for
+ loopback, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 100.64.0.0/10 and .local hosts. Every
+ public host must use HTTPS.
+-->
+<network-security-config>
+ <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

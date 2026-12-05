@@ -1,0 +1,13 @@
+{
+  "PlaySessionId": "fixture-session",
+  "MediaSources": [{
+    "Id": "source-1",
+    "TranscodingUrl": "/Videos/movie-1/master.m3u8?ApI_KeY=sample&PlaySessionId=fixture-session",
+    "TranscodingSubProtocol": "hls",
+    "MediaStreams": [
+      {"Index": 1, "Type": "Audio", "Codec": "aac"},
+      {"Index": 2, "Type": "Subtitle", "Codec": "webvtt", "DeliveryUrl": "/Videos/movie-1/source-1/Subtitles/2/Stream.vtt?ApiKey=sample"},
+      {"Index": 3, "Type": "Subtitle", "Codec": "pgssub"}
+    ]
+  }]
+}

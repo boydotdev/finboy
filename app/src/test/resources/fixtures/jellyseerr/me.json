@@ -1,0 +1,21 @@
+{
+  "id": 7,
+  "username": null,
+  "jellyfinUsername": "aster",
+  "plexUsername": null,
+  "displayName": "Aster Reed",
+  "jellyfinUserId": "ac000000000000000000000000000000",
+  "plexId": null,
+  "requestCount": 367,
+  "userType": 3,
+  "permissions": 2,
+  "warnings": [],
+  "createdAt": "2025-03-08T12:00:00.000Z",
+  "updatedAt": "2025-03-08T12:00:00.000Z",
+  "recoveryLinkExpirationDate": null,
+  "movieQuotaLimit": null,
+  "movieQuotaDays": null,
+  "tvQuotaLimit": null,
+  "tvQuotaDays": null,
+  "settings": null
+}

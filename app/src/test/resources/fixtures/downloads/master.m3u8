@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=950000,RESOLUTION=854x480,CODECS="hvc1.1.6.L93.B0,mp4a.40.2"
+variants/main.m3u8?api_key=fixture-query-secret

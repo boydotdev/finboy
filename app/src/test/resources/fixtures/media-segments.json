@@ -1,0 +1,1 @@
+{"Items":[{"Id":"intro-1","ItemId":"movie-1","Type":"Intro","StartTicks":100000000,"EndTicks":900000000},{"Id":"outro-1","ItemId":"movie-1","Type":"Outro","StartTicks":70000000000,"EndTicks":72000000000},{"Id":"recap-1","ItemId":"episode-1","Type":"Recap","StartTicks":0,"EndTicks":100000000}],"TotalRecordCount":3}

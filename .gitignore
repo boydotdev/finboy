@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+app/build/outputs/roborazzi/
+app/build/reports/roborazzi/
+__pycache__/
+*.pyc
+.DS_Store
